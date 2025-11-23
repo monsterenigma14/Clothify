@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clothify - Discover Your Style</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="container">
+            <a href="index.html" class="navbar-brand">CLOTHIFY</a>
+            <nav class="navbar-nav">
+                </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="top" class="hero">
+            <div class="container">
+                <h1 id="hero-heading">
+                    <span id="animated-text">DISCOVER YOUR STYLE</span>
+                </h1>
+                <p>PREMIUM QUALITY CLOTHING FOR EVERY OCCASION. SHOP OUR CURATED COLLECTION OF TIMELESS PIECES.</p>
+                <div class="hero-links" style="margin-top: 30px;">
+                    <a href="#about" class="btn btn-secondary" style="border-color: white; color: black;">OUR MISSION</a>
+                    <a href="#contact" class="btn btn-secondary" style="border-color: white; color: black;">GET IN TOUCH</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="products" class="product-grid-section">
+            <div class="container">
+                <h2>OUR PRODUCTS</h2>
+
+                <div class="filter-bar">
+                    <div class="search-input-group">
+                        <input type="text" id="product-search" onkeyup="filterAndSortProducts()">
+                        <span class="search-icon">🔍</span>
+                    </div>
+
+                    <div class="filter-dropdown-group">
+                        <label for="sort-by">SORT BY:</label>
+                        <select id="sort-by" onchange="filterAndSortProducts()">
+                            <option value="relevance">MOST RELEVANT</option>
+                            <option value="price-low">PRICE: LOW TO HIGH</option>
+                            <option value="price-high">PRICE: HIGH TO LOW</option>
+                            <option value="name-asc">NAME: A - Z</option>
+                        </select>
+                    </div>
+                </div>
+                <div id="product-grid" class="product-grid">
+                    </div>
+            </div>
+        </section>
+        
+        <section class="video-advert">
+            <video id="homepage-video" loop muted autoplay playsinline>
+                <source src="videos/fashion-ad.mp4" type="video/mp4"> 
+                YOUR BROWSER DOES NOT SUPPORT THE VIDEO TAG.
+            </video>
+            <div class="video-overlay scroll-animate">
+                <h2>CRAFTED FOR ENDURANCE</h2>
+                <p>EACH PIECE IS A TESTAMENT TO QUALITY AND TIMELESS DESIGN. SEE THE DIFFERENCE.</p>
+                <a href="#products" class="btn btn-primary">SHOP THE NEW ARRIVALS</a>
+            </div>
+        </section>
+        <section id="about" class="content-section about-section scroll-animate">
+            <div class="container">
+                <h2 class="section-title">ABOUT CLOTHIFY</h2>
+                <div class="content-box">
+                    <p>
+                        WE BELIEVE THAT STYLE IS TIMELESS. CLOTHIFY WAS FOUNDED ON THE PRINCIPLE OF MINIMALISM AND SUSTAINABILITY, FOCUSING ON DURABLE PIECES OVER FAST FASHION TRENDS. EVERY ITEM IN OUR COLLECTION IS CURATED TO ENSURE HIGH QUALITY, COMFORT, AND VERSATILITY.
+                    </p>
+                    <p>
+                        OUR GOAL IS TO SIMPLIFY YOUR WARDROBE. WE ARE COMMITTED TO ETHICAL SOURCING AND TRANSPARENT MANUFACTURING, ENSURING YOU CAN FEEL GOOD ABOUT WHAT YOU WEAR.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="content-section contact-section scroll-animate">
+            <div class="container">
+                <h2 class="section-title">CONTACT US</h2>
+                <div class="content-box contact-form-grid">
+                    <div class="contact-details">
+                        <p>HAVE A QUESTION ABOUT YOUR ORDER OR OUR PRODUCTS? FILL OUT THE FORM BELOW, AND OUR CUSTOMER SERVICE TEAM WILL RESPOND WITHIN 24 HOURS.</p>
+                        <p style="margin-top: 20px;">
+                            <Strong>CUSTOMER SERVICE:</Strong><br>
+                            EMAIL: SUPPORT@CLOTHIFY.COM<br>
+                            PHONE: (555) 123-4567
+                        </p>
+                    </div>
+                    <form class="contact-form">
+                        <div class="form-group">
+                            <label for="contact-name">YOUR NAME</label>
+                            <input type="text" id="contact-name">
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-email">YOUR EMAIL</label>
+                            <input type="email" id="contact-email">
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-message">YOUR MESSAGE</label>
+                            <textarea id="contact-message" rows="4"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">SEND MESSAGE</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-links">
+                <a href="index.html#about">ABOUT US</a>
+                <a href="#">FAQ</a>
+                <a href="index.html#contact">CONTACT US</a>
+                <a href="#">TERMS OF SERVICE</a>
+            </div>
+            <p class="footer-copyright">&copy; 2025 CLOTHIFY. ALL RIGHTS RESERVED.</p>
+        </div>
+    </footer>
+
+    <div id="product-modal" class="modal-overlay" style="display: none;">
+        <div class="modal-content">
+            <button class="modal-close" id="modal-close-btn">&times;</button>
+            <div id="modal-body">
+                </div>
+        </div>
+    </div>
+
+    <div id="toast-notification" class="toast">
+        </div>
+
+    <script src="main.js"></script>
+    <script src="products.js"></script>
+    <script src="demo-setup.js"></script>
+    <script src="app.js"></script>
+
+</body>
+</html>

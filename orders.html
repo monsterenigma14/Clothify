@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Orders - Clothify</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="container">
+            <a href="index.html" class="navbar-brand">Clothify</a>
+            <nav class="navbar-nav">
+                </nav>
+        </div>
+    </header>
+
+    <main class="orders-list-page">
+        <div class="container">
+            <h1 class="page-title">Your Orders</h1>
+            
+            <div id="orders-list-container">
+                </div>
+            
+            <div id="orders-empty-msg" class="empty-state-container" style="display: none;">
+                <div class="empty-state-emoji">📦</div>
+                <h2>You Have No Orders</h2>
+                <p>All your future orders will appear here. Let's get shopping!</p>
+                <a href="index.html" class="btn btn-primary">Start Shopping</a>
+            </div>
+
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-links">
+                <a href="#">About Us</a>
+                <a href="#">FAQ</a>
+                <a href="#">Shipping & Returns</a>
+                <a href="#">Terms of Service</a>
+                <a href="#">Contact</a>
+            </div>
+            <p class="footer-copyright">&copy; 2025 Clothify. All rights reserved.</p>
+        </div>
+    </footer>
+    
+    <div id="toast-notification" class="toast"></div>
+
+    <script src="main.js"></script>
+    <script src="products.js"></script>
+    <script src="demo-setup.js"></script>
+    <script src="orders.js"></script>
+</body>
+</html>

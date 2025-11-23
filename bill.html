@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clothify Invoice</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <style>
+        body {
+            background-color: var(--grey-light);
+            font-family: var(--font-family);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        .toolbar {
+            padding: 20px;
+            background-color: var(--grey-dark);
+            text-align: center;
+        }
+        .toolbar .btn {
+            background-color: var(--secondary-color);
+            color: var(--primary-color);
+            border-color: var(--secondary-color);
+        }
+        .toolbar .btn:hover {
+            background-color: var(--grey-light);
+        }
+        .invoice-box {
+            width: 800px;
+            max-width: 90%;
+            margin: 40px auto;
+            padding: 40px;
+            background-color: var(--secondary-color);
+            border-radius: var(--border-radius-card);
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+        
+        /* Header */
+        .invoice-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            border-bottom: 2px solid var(--grey-light);
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+        .invoice-header h1 {
+            font-size: 32px;
+            margin: 0;
+            letter-spacing: 1.5px;
+        }
+        .invoice-header .company-details {
+            text-align: right;
+            font-size: 14px;
+            color: var(--grey-medium);
+        }
+        
+        /* Order Details */
+        .order-meta {
+            font-size: 14px;
+            margin-bottom: 30px;
+            line-height: 1.8;
+        }
+        .order-meta strong {
+            color: var(--primary-color);
+            display: inline-block;
+            width: 120px;
+        }
+        
+        /* Table */
+        .items-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        .items-table thead th {
+            text-align: left;
+            padding: 12px;
+            border-bottom: 2px solid var(--primary-color);
+            font-size: 14px;
+        }
+        .items-table tbody td {
+            padding: 15px 12px;
+            border-bottom: 1px solid var(--grey-light);
+            font-size: 15px;
+        }
+        .items-table .item-name {
+            font-weight: 700;
+        }
+        .items-table .align-right {
+            text-align: right;
+            font-weight: 700;
+        }
+        
+        /* Summary */
+        .summary-section {
+            display: flex;
+            justify-content: flex-end;
+            margin-top: 30px;
+        }
+        .summary-table {
+            width: 300px;
+            font-size: 15px;
+        }
+        .summary-table td {
+            padding: 8px;
+        }
+        .summary-table .total-row td {
+            font-size: 18px;
+            font-weight: 700;
+            color: var(--primary-color);
+            border-top: 2px solid var(--grey-light);
+            padding-top: 15px;
+        }
+
+        /* Print-only styles */
+        @media print {
+            body {
+                background-color: var(--secondary-color);
+            }
+            .toolbar {
+                display: none;
+            }
+            .invoice-box {
+                width: 100%;
+                max-width: 100%;
+                margin: 0;
+                padding: 0;
+                box-shadow: none;
+                border-radius: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="toolbar">
+        <button class="btn" id="print-button">Print / Save as PDF</button>
+    </div>
+
+    <div class="invoice-box">
+        <div class="invoice-header">
+            <h1>Clothify</h1>
+            <div class="company-details">
+                <p>Clothify Inc.</p>
+                <p>Nagpur, Maharashtra</p>
+                <p>contact@clothify.com</p>
+            </div>
+        </div>
+
+        <div class="order-meta" id="order-meta-info">
+            </div>
+
+        <div class="order-meta" id="shipping-info">
+            </div>
+        
+        <table class="items-table">
+            <thead>
+                <tr>
+                    <th>Item</th>
+                    <th>Quantity</th>
+                    <th class="align-right">Total</th>
+                </tr>
+            </thead>
+            <tbody id="bill-items-list">
+                </tbody>
+        </table>
+
+        <div class="summary-section">
+            <table class="summary-table">
+                <tbody id="bill-summary">
+                    </tbody>
+            </table>
+        </div>
+    </div>
+
+    <script src="products.js"></script>
+    <script src="bill.js"></script>
+
+</body>
+</html>

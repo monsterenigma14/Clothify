@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - Clothify</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="form-page-layout">
+
+    <header class="navbar">
+        <div class="container">
+            <a href="index.html" class="navbar-brand">Clothify</a>
+            <nav class="navbar-nav">
+                </nav>
+        </div>
+    </header>
+
+    <main class="form-page-container">
+        <div class="form-box">
+            <h2>Register</h2>
+            <form id="register-form">
+                <div class="form-group">
+                    <label for="full-name">Full Name</label>
+                    <input type="text" id="full-name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" required>
+                </div>
+                <button type="submit" class="btn btn-primary" style="width: 90%;">Create Account</button>
+            </form>
+            <p class="form-redirect">
+                Already have an account? <a href="login.html">Login here</a>
+            </form>
+        </div>
+    </main>
+
+    <div id="toast-notification" class="toast"></div>
+
+    <script src="main.js"></script>
+    <script src="register.js"></script>
+</body>
+</html>

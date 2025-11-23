@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Details - Clothify</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="container">
+            <a href="index.html" class="navbar-brand">Clothify</a>
+            <nav class="navbar-nav">
+                </nav>
+        </div>
+    </header>
+
+    <main class="order-details-page">
+        <div class="container">
+            <div class="order-header">
+                <h1 class="page-title">Order Details</h1>
+                <p id="order-id-display">Order ID: </p>
+                <p id="order-date-display">Placed on: </p>
+            </div>
+
+            <div class="payment-status" id="payment-status-container">
+                </div>
+
+            <div class="order-layout">
+                <div class="order-main-content">
+                    <h2>Order Items</h2>
+                    <div class="order-items-list" id="order-items-list">
+                        </div>
+
+                    <h2 style="margin-top: 30px;">Shipping Information</h2>
+                    <div class="shipping-info-content" id="shipping-info-content">
+                        </div>
+                </div>
+
+                <aside class="order-summary">
+                    <h2>Order Summary</h2>
+                    <div class="summary-row">
+                        <span>Subtotal</span>
+                        <span id="summary-subtotal">$0.00</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>Shipping</span>
+                        <span id="summary-shipping">$0.00</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>Tax (15%)</span>
+                        <span id="summary-tax">$0.00</span>
+                    </div>
+                    <div class="summary-row total">
+                        <span>Total</span>
+                        <span id="summary-total">$0.00</span>
+                    </div>
+                    <a href="index.html" class="btn btn-secondary" style="width: 100%; margin-top: 20px;">Continue Shopping</a>
+                </aside>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-links">
+                <a href="#">About Us</a>
+                <a href="#">FAQ</a>
+                <a href="#">Shipping & Returns</a>
+                <a href="#">Terms of Service</a>
+                <a href="#">Contact</a>
+            </div>
+            <p class="footer-copyright">&copy; 2025 Clothify. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <div id="toast-notification" class="toast"></div>
+
+    <div id="loader-overlay" style="display: none;">
+        <div class="loader-spinner"></div>
+        <div class="loader-text" id="loader-text">Processing Payment...</div>
+    </div>
+    <script src="main.js"></script>
+    <script src="products.js"></script>
+    <script src="demo-setup.js"></script>
+    <script src="order-details.js"></script>
+
+</body>
+</html>
